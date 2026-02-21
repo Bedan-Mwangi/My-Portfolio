@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Bedan Mwangi</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+
+<body class="flex min-h-screen bg-black text-white">
+
+  <!-- SIDEBAR -->
+  <nav class="w-64 bg-black sticky top-0 min-h-screen p-6 flex flex-col items-center overflow-y-auto border-r border-white/10">
+
+    <div class="flex flex-col items-center mb-10 w-full">
+      <div class="w-36 h-36 rounded-full ring-4 ring-red-600 overflow-hidden mb-4 shadow-xl">
+        <img src="resources\bedanmwangi_1725270955_94.jpg" class="w-full h-full object-cover">
+      </div>
+
+      <h4 class="text-2xl font-extrabold text-center">Bedan Mwangi</h4>
+
+       <!-- Social Icons -->
+      <div class="flex gap-8 mt-6">
+
+        <!-- GitHub -->
+        <a href="https://github.com/Bedan-Mwangi" target="_blank" aria-label="GitHub">
+          <i class="fab fa-github text-3xl hover:text-red-500 hover:scale-110 transition duration-300"></i>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/bedan-mwangi-5602021a3/" target="_blank" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in text-3xl hover:text-red-500 hover:scale-110 transition duration-300"></i>
+        </a>
+
+        <!-- Twitter (Replace with your username) -->
+        <a href="https://x.com/bedanmwangi173" target="_blank" aria-label="Twitter">
+          <i class="fab fa-x-twitter text-3xl hover:text-red-500 hover:scale-110 transition duration-300"></i>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/b33day/" target="_blank" aria-label="Instagram">
+          <i class="fab fa-instagram text-3xl hover:text-red-500 hover:scale-110 transition duration-300"></i>
+        </a>
+
+      </div>
+    </div>
+
+    <ul class="w-full space-y-6 text-xl">
+      <li><a href="index.html" class="hover:text-red-500">Home</a></li>
+      <li><a href="about.html" class="hover:text-red-500">About</a></li>
+      <li><a href="resume.html" class="hover:text-red-500">Resume</a></li>
+      <li><a href="projects.html" class="hover:text-red-500">Projects</a></li>
+      <li><a href="services.html" class="hover:text-red-500">Services</a></li>
+      <li><a href="contact.html" class="text-red-500">Contact</a></li>
+      <li><a href="blog.html" class="hover:text-red-500">Blog</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 p-14 overflow-y-auto">
+
+    <!-- Header -->
+    <section class="mb-16">
+      <h1 class="text-5xl font-extrabold mb-4">Contact Me</h1>
+      <p class="text-white/70 max-w-3xl text-lg">
+        Have a question or want to work together? Send me a message below.
+      </p>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="max-w-3xl">
+      <form class="flex flex-col gap-6">
+
+        <div>
+          <label for="name" class="block mb-2 text-white font-semibold">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name"
+                 class="w-full p-3 rounded-lg bg-black border border-red-600 text-white focus:outline-none focus:ring-2 focus:ring-red-600">
+        </div>
+
+        <div>
+          <label for="email" class="block mb-2 text-white font-semibold">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com"
+                 class="w-full p-3 rounded-lg bg-black border border-red-600 text-white focus:outline-none focus:ring-2 focus:ring-red-600">
+        </div>
+
+        <div>
+          <label for="message" class="block mb-2 text-white font-semibold">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Your message..."
+                    class="w-full p-3 rounded-lg bg-black border border-red-600 text-white focus:outline-none focus:ring-2 focus:ring-red-600"></textarea>
+        </div>
+
+        <button type="submit"
+                class="px-6 py-3 bg-red-600 font-bold rounded-lg hover:bg-red-500 transition flex items-center gap-2">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/+254115271797" target="_blank"
+     class="fixed bottom-6 right-6 bg-green-500 p-4 rounded-full shadow-lg hover:bg-green-600 transition flex items-center justify-center">
+    <i class="fab fa-whatsapp text-2xl text-white"></i>
+  </a>
+
+</body>
+</html>
